@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #0a2540;
+    color: white;
+    padding: 25px;
+}
+
+.phone {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.product {
+    background-color: white;
+    margin: 40px auto;
+    padding: 25px;
+    width: 80%;
+    max-width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.price {
+    font-size: 26px;
+    color: green;
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: orange;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    background-color: darkorange;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #ddd;
+}

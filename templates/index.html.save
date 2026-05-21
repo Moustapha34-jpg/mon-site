@@ -1,0 +1,31 @@
+<p class="phone">📞 +221 <a 
+href="https://wa.me/2250123456789?text=Bonjour%20je%20veux%20commander%20le%20produit"
+   class="btn whatsapp">
+   Commander sur WhatsApp
+</a><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ma Boutique</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Ma Boutique</h1>
+    <p class="phone">📞 +225 01 23 45 67 89</p>
+</header>
+
+<section class="product">
+    <h2>Produit de Qualité</h2>
+    <p>Livraison rapide – Satisfaction garantie</p>
+    <p class="price">10 000 FCFA</p>
+    <a href="tel:+2250123456789" class="btn">Commander maintenant</a>
+</section>
+
+<footer>
+    <p>Paiement à la livraison – Service client disponible</p>
+</footer>
+
+</body>
+</html>
